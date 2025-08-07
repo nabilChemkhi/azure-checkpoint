@@ -1,0 +1,169 @@
+/* frontend/src/App.css */
+
+
+/* Styles généraux du corps de la page */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+
+/* Conteneur principal de l'application */
+
+#root {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Titres */
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #555;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+
+/* Formulaire d'ajout de tâche */
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    /* Permet aux éléments de passer à la ligne si l'espace est insuffisant */
+    gap: 10px;
+    /* Espace entre les éléments du formulaire */
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+form input[type="text"] {
+    flex: 1;
+    /* Les inputs prennent l'espace disponible */
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+form input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+form button {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+
+/* Liste des tâches */
+
+ul {
+    list-style: none;
+    /* Supprime les puces par défaut */
+    padding: 0;
+}
+
+li {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Texte de la tâche (titre et description) */
+
+li span {
+    flex-grow: 1;
+    /* Permet au texte de prendre l'espace restant */
+    margin-right: 15px;
+    color: #333;
+}
+
+
+/* Boutons de la tâche */
+
+li button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+    /* Espacement entre les boutons */
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+li button:first-of-type {
+    /* Pour le bouton "Marquer Complète/Incomplète" */
+    background-color: #28a745;
+    /* Vert */
+    color: white;
+}
+
+li button:first-of-type:hover {
+    background-color: #218838;
+}
+
+li button:last-of-type {
+    /* Pour le bouton "Supprimer" */
+    background-color: #dc3545;
+    /* Rouge */
+    color: white;
+}
+
+li button:last-of-type:hover {
+    background-color: #c82333;
+}
+
+
+/* Style pour les tâches complétées */
+
+li.completed {
+    background-color: #e9ecef;
+    /* Couleur de fond plus claire */
+    text-decoration: line-through;
+    color: #6c757d;
+}
